@@ -1,9 +1,8 @@
 {
   "rewrites": [
     {
-      "source": "/:path*",
-      "destination": "https://generativelanguage.googleapis.com/:path*"
+      "source": "/v1/:path*",
+      "destination": "https://generativelanguage.googleapis.com/v1beta/openai/:path*"
     }
   ]
 }
-
